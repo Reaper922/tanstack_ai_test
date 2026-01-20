@@ -1,0 +1,12 @@
+{
+  "name": "tanstack_ai_test",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev"
+  }
+}
